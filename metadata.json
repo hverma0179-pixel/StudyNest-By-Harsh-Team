@@ -1,0 +1,6 @@
+{
+  "name": "StudyNest",
+  "description": "AI study workspace for Classes 1–12 (especially Class 10 MP Board & CBSE) with incremental PDF OCR in Hindi and English, summaries, topic-wise 4-option MCQs, timed tests, saved notes, and admin reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
